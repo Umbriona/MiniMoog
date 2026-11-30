@@ -497,6 +497,526 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MiniMoog:2n3904"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 3.556 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "2N3904"
+				(at 6.604 -3.048 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "2n3904_0_1"
+				(polyline
+					(pts
+						(xy -3.81 0) (xy -0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 1.905) (xy -0.635 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "2n3904_1_1"
+				(polyline
+					(pts
+						(xy -0.635 0.635) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -0.635) (xy 1.27 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.778) (xy 0.508 -1.27) (xy 1.016 -2.286) (xy 0 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at 1.27 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MiniMoog:2n3906"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 4.064 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "2N3906"
+				(at 7.112 -2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "2n3906_0_1"
+				(polyline
+					(pts
+						(xy -3.81 0) (xy -0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 1.905) (xy -0.635 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 0.635) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -0.635) (xy 1.27 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.778) (xy 0.508 -2.286) (xy 0 -1.27) (xy 1.016 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "2n3906_1_1"
+				(pin passive line
+					(at 1.27 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "MiniMoog:NTE133"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -858,7 +1378,7 @@
 	)
 	(global_label "4"
 		(shape input)
-		(at 250.19 135.89 0)
+		(at 274.32 134.62 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -868,7 +1388,7 @@
 		)
 		(uuid "3ba93d6f-558a-4041-901f-4b46a35c8397")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.3847 135.89 0)
+			(at 278.5147 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -882,7 +1402,7 @@
 	)
 	(global_label "5"
 		(shape input)
-		(at 250.19 138.43 0)
+		(at 274.32 137.16 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -892,7 +1412,7 @@
 		)
 		(uuid "3fea7303-6478-413b-b2d4-f507f0b7f48c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.3847 138.43 0)
+			(at 278.5147 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -954,7 +1474,7 @@
 	)
 	(global_label "3"
 		(shape input)
-		(at 250.19 146.05 0)
+		(at 274.32 144.78 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -964,7 +1484,7 @@
 		)
 		(uuid "68de6c13-7d6b-4508-8263-936e09a25170")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.3847 146.05 0)
+			(at 278.5147 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1074,7 +1594,7 @@
 	)
 	(global_label "7"
 		(shape input)
-		(at 250.19 107.95 0)
+		(at 274.32 106.68 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1084,7 +1604,7 @@
 		)
 		(uuid "84813337-52c3-43e0-8023-ef84cf3689fb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.3847 107.95 0)
+			(at 278.5147 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1146,7 +1666,7 @@
 	)
 	(global_label "10"
 		(shape input)
-		(at 250.19 81.28 0)
+		(at 274.32 80.01 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1156,7 +1676,7 @@
 		)
 		(uuid "8f8bf1a0-6179-4c7c-94fe-e2597818f66a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 255.5942 81.28 0)
+			(at 279.7242 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1242,7 +1762,7 @@
 	)
 	(global_label "6"
 		(shape input)
-		(at 250.19 93.98 0)
+		(at 274.32 92.71 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1252,7 +1772,7 @@
 		)
 		(uuid "afbf2e39-00f9-4992-a1bc-cccae1e46a23")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.3847 93.98 0)
+			(at 278.5147 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1266,7 +1786,7 @@
 	)
 	(global_label "1"
 		(shape input)
-		(at 250.19 115.57 0)
+		(at 274.32 114.3 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1276,7 +1796,7 @@
 		)
 		(uuid "b399b271-e7ae-49dc-a48b-22cad24a0692")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.3847 115.57 0)
+			(at 278.5147 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1290,7 +1810,7 @@
 	)
 	(global_label "2"
 		(shape input)
-		(at 250.19 127 0)
+		(at 274.32 125.73 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1300,7 +1820,7 @@
 		)
 		(uuid "b806437a-a4ea-4e1e-bbcf-f0495b59e32f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.3847 127 0)
+			(at 278.5147 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1314,7 +1834,7 @@
 	)
 	(global_label "8"
 		(shape input)
-		(at 250.19 100.33 0)
+		(at 274.32 99.06 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1324,7 +1844,7 @@
 		)
 		(uuid "b8d6654a-3a0d-4cc1-a58f-31dbfb6de841")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.3847 100.33 0)
+			(at 278.5147 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1362,7 +1882,7 @@
 	)
 	(global_label "9"
 		(shape input)
-		(at 250.19 86.36 0)
+		(at 274.32 85.09 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1372,7 +1892,7 @@
 		)
 		(uuid "bff6191d-53b8-42ec-8744-e52a7d7fa20b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.3847 86.36 0)
+			(at 278.5147 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1529,8 +2049,8 @@
 		)
 	)
 	(symbol
-		(lib_id "2n3392:2N3904")
-		(at 186.69 83.82 0)
+		(lib_id "Device:R")
+		(at 204.47 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1539,9 +2059,90 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
+		(uuid "134b584f-02c6-4713-9e2e-96c6f8a0eca1")
+		(property "Reference" "R51"
+			(at 207.01 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "560"
+			(at 207.01 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
+			(at 202.692 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 204.47 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "745d60a0-4144-44a9-9cfb-a17606eaaaac")
+		)
+		(pin "1"
+			(uuid "51b3afbf-2466-4621-8e79-c3f15c0a85d2")
+		)
+		(instances
+			(project "contour_generator_and_keybprd"
+				(path "/e5941e25-9fa6-4475-ab4f-9e706d46d0da"
+					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "2n3392:2N3904")
+		(at 187.96 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
 		(uuid "3166d1a6-47ce-48d0-8e00-a9d3ae107899")
 		(property "Reference" "Q23"
-			(at 191.77 82.5499 0)
+			(at 193.04 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1552,7 +2153,7 @@
 			)
 		)
 		(property "Value" "2N3392"
-			(at 191.77 85.0899 0)
+			(at 193.04 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1563,7 +2164,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 191.77 85.725 0)
+			(at 193.04 85.725 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1576,7 +2177,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3903-D.PDF"
-			(at 186.69 83.82 0)
+			(at 187.96 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1588,7 +2189,7 @@
 			)
 		)
 		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, TO-92"
-			(at 186.69 83.82 0)
+			(at 187.96 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1599,7 +2200,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 186.69 83.82 0)
+			(at 187.96 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1610,7 +2211,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=E 2=B 3=C"
-			(at 186.69 83.82 0)
+			(at 187.96 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1640,7 +2241,7 @@
 	)
 	(symbol
 		(lib_id "MiniMoog:NTE133")
-		(at 236.22 109.22 270)
+		(at 228.6 127 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1650,7 +2251,7 @@
 		(dnp no)
 		(uuid "3e22d38e-c8a6-42af-96ed-d5aa18db8033")
 		(property "Reference" "Q3"
-			(at 236.22 114.3 90)
+			(at 228.6 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1660,7 +2261,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 236.22 109.22 0)
+			(at 228.6 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1670,7 +2271,7 @@
 			)
 		)
 		(property "Footprint" "footprints_moog:NTE133"
-			(at 236.22 109.22 0)
+			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1681,7 +2282,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.22 109.22 0)
+			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1692,7 +2293,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 236.22 109.22 0)
+			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1721,8 +2322,339 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 226.06 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "52db6405-917f-4c14-b50b-ab2a7eeacbf2")
+		(property "Reference" "R59"
+			(at 228.6 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.9k"
+			(at 228.6 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
+			(at 224.282 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 226.06 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f209fba8-90d5-4b04-b3df-a28876220151")
+		)
+		(pin "1"
+			(uuid "c75356fd-744d-4936-8564-f7d48ae07021")
+		)
+		(instances
+			(project "contour_generator_and_keybprd"
+				(path "/e5941e25-9fa6-4475-ab4f-9e706d46d0da"
+					(reference "R59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MiniMoog:2n3904")
+		(at 260.35 100.33 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6e1b41c4-310d-4b5b-80b6-75415575fbe5")
+		(property "Reference" "Q11"
+			(at 256.54 99.0599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N3904"
+			(at 256.54 101.5999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints_moog:2N3904"
+			(at 260.35 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 260.35 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "88f30e3d-d29f-4b4f-8bce-e1c9854c56ae")
+		)
+		(pin "1"
+			(uuid "c09d9ef8-97fb-4bce-b510-c46df9717f39")
+		)
+		(pin "3"
+			(uuid "4f0ac5db-040e-4142-9e2d-f9f6ccad834b")
+		)
+		(instances
+			(project "contour_generator_and_keybprd"
+				(path "/e5941e25-9fa6-4475-ab4f-9e706d46d0da"
+					(reference "Q11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 190.5 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "731a24ea-13de-4070-a065-c4e0b1bc8dfa")
+		(property "Reference" "R58"
+			(at 193.04 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "6.2k"
+			(at 193.04 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
+			(at 188.722 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 190.5 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "48518e19-c480-49f8-88cf-b5f8597060b8")
+		)
+		(pin "1"
+			(uuid "0e2f6a89-b9aa-45ca-a10e-3c12f4021af3")
+		)
+		(instances
+			(project "contour_generator_and_keybprd"
+				(path "/e5941e25-9fa6-4475-ab4f-9e706d46d0da"
+					(reference "R58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 170.18 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7f119404-3556-4a31-a1dd-b1cfbd26bc60")
+		(property "Reference" "R53"
+			(at 172.72 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7M"
+			(at 172.72 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
+			(at 168.402 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 170.18 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9ca02825-541b-4a2a-b5a8-cbd910b0896e")
+		)
+		(pin "1"
+			(uuid "d3c34e63-6c22-4b21-be9d-d769b42d6921")
+		)
+		(instances
+			(project "contour_generator_and_keybprd"
+				(path "/e5941e25-9fa6-4475-ab4f-9e706d46d0da"
+					(reference "R53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "2n4058:2N3906")
-		(at 210.82 66.04 0)
+		(at 215.9 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1733,7 +2665,7 @@
 		(fields_autoplaced yes)
 		(uuid "c6f5df13-61ee-4e72-8533-9bba10b38705")
 		(property "Reference" "Q24"
-			(at 215.9 64.7699 0)
+			(at 220.98 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1744,7 +2676,7 @@
 			)
 		)
 		(property "Value" "2N4058"
-			(at 215.9 67.3099 0)
+			(at 220.98 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1755,7 +2687,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 215.9 67.945 0)
+			(at 220.98 75.565 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1768,7 +2700,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 66.04 0)
+			(at 215.9 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1780,7 +2712,7 @@
 			)
 		)
 		(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, TO-92"
-			(at 210.82 66.04 0)
+			(at 215.9 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1791,7 +2723,7 @@
 			)
 		)
 		(property "Sim.Device" "PNP"
-			(at 210.82 66.04 0)
+			(at 215.9 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1802,7 +2734,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=E 2=B 3=C"
-			(at 210.82 66.04 0)
+			(at 215.9 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1831,9 +2763,8 @@
 		)
 	)
 	(symbol
-		(lib_id "MiniMoog:NTE133")
-		(at 234.95 87.63 270)
-		(mirror x)
+		(lib_id "MiniMoog:2n3906")
+		(at 243.84 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1841,9 +2772,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d80af095-3129-4c53-82a0-eaf6c5a5dd24")
-		(property "Reference" "Q2"
-			(at 234.95 82.55 90)
+		(fields_autoplaced yes)
+		(uuid "d77835a1-55d0-49c6-84c3-4dd3c7c7135a")
+		(property "Reference" "Q9"
+			(at 243.84 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1852,8 +2784,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 234.95 87.63 0)
+		(property "Value" "2N3906"
+			(at 243.84 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1862,8 +2794,8 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints_moog:NTE133"
-			(at 234.95 87.63 0)
+		(property "Footprint" "footprints_moog:2N3904"
+			(at 243.84 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1874,7 +2806,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 87.63 0)
+			(at 243.84 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1885,7 +2817,90 @@
 			)
 		)
 		(property "Description" ""
-			(at 234.95 87.63 0)
+			(at 243.84 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d2b01d27-8a59-453e-bb1a-9de8a2ae5aea")
+		)
+		(pin "3"
+			(uuid "0546dfad-f4b5-46e7-aaf3-43c914acef23")
+		)
+		(pin "2"
+			(uuid "0379b579-cea0-49c9-9f21-a4e7800fb334")
+		)
+		(instances
+			(project "contour_generator_and_keybprd"
+				(path "/e5941e25-9fa6-4475-ab4f-9e706d46d0da"
+					(reference "Q9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MiniMoog:NTE133")
+		(at 223.52 110.49 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d80af095-3129-4c53-82a0-eaf6c5a5dd24")
+		(property "Reference" "Q2"
+			(at 223.52 105.41 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 223.52 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprints_moog:NTE133"
+			(at 223.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 223.52 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1915,7 +2930,8 @@
 	)
 	(symbol
 		(lib_id "2n3392:2N3904")
-		(at 212.09 82.55 0)
+		(at 207.01 83.82 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1923,10 +2939,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e10f3391-2601-4b0f-a2a1-1ca9d7f466a5")
 		(property "Reference" "Q14"
-			(at 217.17 81.2799 0)
+			(at 201.93 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1937,7 +2952,7 @@
 			)
 		)
 		(property "Value" "2N3392"
-			(at 217.17 83.8199 0)
+			(at 201.93 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1948,7 +2963,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 217.17 84.455 0)
+			(at 201.93 85.725 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1961,7 +2976,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3903-D.PDF"
-			(at 212.09 82.55 0)
+			(at 207.01 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1973,7 +2988,7 @@
 			)
 		)
 		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, TO-92"
-			(at 212.09 82.55 0)
+			(at 207.01 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1984,7 +2999,7 @@
 			)
 		)
 		(property "Sim.Device" "NPN"
-			(at 212.09 82.55 0)
+			(at 207.01 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1995,7 +3010,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=E 2=B 3=C"
-			(at 212.09 82.55 0)
+			(at 207.01 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2018,6 +3033,88 @@
 			(project "contour_generator_and_keybprd"
 				(path "/e5941e25-9fa6-4475-ab4f-9e706d46d0da"
 					(reference "Q14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 234.95 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f589fa6f-6a85-4c2e-aacf-3adfdb7a566d")
+		(property "Reference" "R61"
+			(at 237.49 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 237.49 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
+			(at 233.172 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 234.95 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1da04d90-742d-4339-abde-d2a883b7b01a")
+		)
+		(pin "1"
+			(uuid "8e61c54a-a6cc-417c-949f-4c4107ae8c0c")
+		)
+		(instances
+			(project "contour_generator_and_keybprd"
+				(path "/e5941e25-9fa6-4475-ab4f-9e706d46d0da"
+					(reference "R61")
 					(unit 1)
 				)
 			)
